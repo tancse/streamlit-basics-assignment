@@ -1,0 +1,1 @@
+This is a simple Streamlit app to filter and visualize product sales data by category.
